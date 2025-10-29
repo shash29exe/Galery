@@ -1,4 +1,4 @@
-# My Debian 12 screenshotes.
+# My Debian 12 screenshots.
 
 ## Desktop
 ![Desktop](desktop.png)
